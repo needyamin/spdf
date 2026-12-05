@@ -1,0 +1,2 @@
+*.mt linguist-language=Text -linguist-detectable
+*.matrix linguist-language=Text -linguist-detectable
